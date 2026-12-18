@@ -14,7 +14,7 @@ Paste a site URL. Doorframe reads its `agent-manifest.json`, network definition 
 
 ## Why
 
-The challenge's first gate is spec conformance, and the official repository's Testing section still says "TODO Run the validation script". Builders need to know, before they submit, whether a peer on another origin can actually load their network. Some failures are invisible from your own origin: a site can work perfectly for its own visitors and still be unreadable to every other agentic website because its public files send no CORS header.
+The challenge's first gate is spec conformance. The official repository now ships the Stage 1 script (`node conformance/check_site.mjs <url>`, run in Node with headless Chrome); Doorframe gives the same kind of file-level reading in the browser, with no install, plus a paste mode and an agent desk that explains the fix. Builders need to know, before they submit, whether a peer on another origin can actually load their network. Some failures are invisible from your own origin: a site can work perfectly for its own visitors and still be unreadable to every other agentic website because its public files send no CORS header.
 
 ## What is in this site (spec mapping)
 
